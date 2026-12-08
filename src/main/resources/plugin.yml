@@ -1,0 +1,58 @@
+name: SimpleTPA
+version: '${version}'
+main: io.github.hsdhdxhhx.simpletpa.SimpleTPAPlugin
+api-version: '1.21'
+description: Lightweight teleport request plugin for Paper servers.
+author: hsdhdxhhx
+
+commands:
+  tpa:
+    description: Request to teleport to another player.
+    usage: /tpa <player>
+    permission: simpletpa.tpa
+  tpahere:
+    description: Request another player to teleport to you.
+    usage: /tpahere <player>
+    permission: simpletpa.tpahere
+  tpaccept:
+    description: Accept a pending teleport request.
+    usage: /tpaccept [player]
+    permission: simpletpa.accept
+  tpdeny:
+    description: Deny a pending teleport request.
+    usage: /tpdeny [player]
+    permission: simpletpa.deny
+  tpatoggle:
+    description: Toggle receiving incoming teleport requests.
+    usage: /tpatoggle
+    permission: simpletpa.toggle
+  simpletpa:
+    description: Administrative command for SimpleTPA.
+    usage: /simpletpa reload
+    permission: simpletpa.admin
+
+permissions:
+  simpletpa.tpa:
+    description: Allows using /tpa.
+    default: true
+  simpletpa.tpahere:
+    description: Allows using /tpahere.
+    default: true
+  simpletpa.accept:
+    description: Allows using /tpaccept.
+    default: true
+  simpletpa.deny:
+    description: Allows using /tpdeny.
+    default: true
+  simpletpa.toggle:
+    description: Allows using /tpatoggle.
+    default: true
+  simpletpa.admin:
+    description: Allows reloading SimpleTPA configuration.
+    default: op
+  simpletpa.bypass.warmup:
+    description: Bypasses teleport warmup delay.
+    default: op
+  simpletpa.bypass.cooldown:
+    description: Bypasses teleport cooldown.
+    default: op
